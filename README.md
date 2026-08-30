@@ -24,7 +24,6 @@ It also implements important backend concepts such as idempotency, database cons
 - Usage-based billing
 - Invoice generation
 - Duplicate invoice prevention
-- JWT authentication
 - Role-based authorization
 - User approval
 - PostgreSQL database
@@ -34,7 +33,6 @@ It also implements important backend concepts such as idempotency, database cons
 - Pagination and filtering
 - Automated testing using Pytest
 - Swagger/OpenAPI documentation
-- Health check endpoint
 
 ---
 
@@ -46,7 +44,6 @@ It also implements important backend concepts such as idempotency, database cons
 - **SQLAlchemy**
 - **Alembic**
 - **Pydantic**
-- **JWT**
 - **Passlib / Bcrypt**
 - **Pytest**
 - **Swagger / OpenAPI**
